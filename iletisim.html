@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Sahaf Sitesi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Ortalanmış tablo menü yapısı -->
+    <table>
+        <tr>
+            <td><a href="index.html">Ana Sayfa</a></td>
+            <td><a href="hakkimda.html" target="_blank">Hakkımda</a></td>
+            <td><a href="blog.html" target="_blank">Blog</a></td>
+            <td><a href="galeri.html" target="_blank">Galeri</a></td>
+            <td><a href="iletisim.html" target="_blank">İletişim</a></td>
+        </tr>
+    </table>
+
+    <div style="margin-top: 40px; text-align: center;">
+        <h1>İletişim</h1>
+
+    </div>
+    <div class="iletisim-konteyner" style="display: flex; gap: 30px; padding: 20px; max-width: 1200px; margin: 0 auto; align-items: stretch;">
+        <div class="sol-sutun" style="width: 50%; display: flex; flex-direction: column;">
+            <img src="img/harita.jpg" alt="Sahaf Konumu" style="width:100%; height:auto; border: 2px solid #5d4037; box-shadow: 5px 5px 15px rgba(0,0,0,0.1);">
+            <div class="adres-metni" style="margin-top: 15px; font-family: 'Arial', sans-serif; font-size: 18px; color: #5d4037; text-align: center;">
+                <strong>Adres:</strong> Kitapçılar Çarşısı No: 42
+            </div>
+        </div>
+        <div class="sag-sutun" style="width: 50%;">
+            <div style="width:100%; height:100%; background-color: #d2b48c; padding: 20px; border: 2px solid #5d4037; box-shadow: 5px 5px 15px rgba(0,0,0,0.1); box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <p style="font-family: 'Arial', sans-serif; font-size: 18px; color: #5d4037; text-align: center; margin: 0;">
+                    <strong>Telefon:</strong> 0555 123 45 67<br><br>
+                    <strong>E-posta:</strong> info@sahaf.com
+                </p>
+                
+                <hr style="border: 0; border-top: 1px solid #8b7355; margin: 20px 0; width: 80%;"> 
+                <div class="sosyal-medya-sag-alt">
+                <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://facebook.com" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://pinterest.com" target="_blank"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+    
+                
+                <div class="kitap-kulubu-form" style="text-align: center; width: 100%;">
+                    <p style="font-weight: bold; margin-bottom: 10px; font-family: 'Arial', sans-serif; color: #5d4037;">Kitap Kulübümüze Üye Olun</p>
+                    <form style="display: flex; flex-direction: column; align-items: center; gap: 10px;">
+                        <input type="email" placeholder="E-posta adresiniz" class="klup-input">
+                        <button type="submit" class="uye-ol-butonu">Üye Ol</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
